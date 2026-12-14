@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.15",
+    "@tailwindcss/postcss": "^4.3.5",
+    "axios": "^1.22.0",
+    "lucide-react": "^1.91.0",
+    "react-hook-form": "^7.93.0",
+    "react-router-dom": "^7.18.7",
+    "zod": "^4.6.7"
+  }
+}
